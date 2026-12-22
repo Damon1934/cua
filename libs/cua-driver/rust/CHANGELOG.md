@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.84.1](https://github.com/trycua/cua/compare/cua-driver-rs-v0.84.0...cua-driver-rs-v0.84.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **cua-driver:** build the Hyprland plugin against Hyprland main's namespaced managers ([#9742](https://github.com/trycua/cua/issues/9742)) ([05238c9](https://github.com/trycua/cua/commit/05238c96a9c8297d6eec91348bee2d5fe311c767))
+* **cua-driver:** stop semantic DOM fallback reads at the first timeout ([#9690](https://github.com/trycua/cua/issues/9690)) ([d754d3b](https://github.com/trycua/cua/commit/d754d3b683aaa1e58b4a93cbe718f80e3ef67955))
+* **cua-driver:** verify Windows cursor placement before sending a window click ([#9791](https://github.com/trycua/cua/issues/9791)) ([f677ee4](https://github.com/trycua/cua/commit/f677ee4d3dfbf35c777bd1ba369cccb4832c6783))
+
 ## [0.84.0](https://github.com/trycua/cua/compare/cua-driver-rs-v0.83.0...cua-driver-rs-v0.84.0) (2026-12-22)
 
 
